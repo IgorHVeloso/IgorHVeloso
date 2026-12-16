@@ -3,7 +3,7 @@
 <h3 align="center">💻 Front-end Student | 🧪 QA Beginner | 🚀 Tech Enthusiast | 📍 SJC - SP, Brazil</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Age-30-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Age-31-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/From-São José dos Campos-orange?style=for-the-badge">
   <img src="https://img.shields.io/github/followers/IgorHVeloso?style=for-the-badge&color=green">
   <img src="https://komarev.com/ghpvc/?username=IgorHVeloso&label=Profile%20Views&color=blue&style=for-the-badge">
